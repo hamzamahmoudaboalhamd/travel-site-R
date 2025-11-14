@@ -1,8 +1,5 @@
 # ✈️ Travel Site – Responsive web site
-[![Technology: Vanilla JS](https://img.shields.io/badge/Technology-Vanilla%20JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)]()  
-[![Language: HTML/CSS/JS](https://img.shields.io/badge/Language-HTML%20%7C%20CSS%20%7C%20JavaScript-blue?style=flat-square)]()  
-[![Feature: UI/UX](https://img.shields.io/badge/Feature-Responsive%20Design-green?style=flat-square)]()  
-[![Status: Completed](https://img.shields.io/badge/Status-Completed-success?style=flat-square)]()  
+[![Technology: Vanilla JS](https://img.shields.io/badge/Technology-Vanilla%20JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)]()  [![Language: HTML/CSS/JS](https://img.shields.io/badge/Language-HTML%20%7C%20CSS%20%7C%20JavaScript-blue?style=flat-square)]()  [![Feature: UI/UX](https://img.shields.io/badge/Feature-Responsive%20Design-green?style=flat-square)]()  [![Status: Completed](https://img.shields.io/badge/Status-Completed-success?style=flat-square)]()  
 
 ---
 
